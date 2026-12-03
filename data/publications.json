@@ -115,6 +115,44 @@
     "topicKeys": []
   },
   {
+    "id": "paper-85c91e2fe304",
+    "label": "Metis",
+    "title": "Metis: Workload-Aware Multi-Dimensional Histograms for Cardinality Estimation",
+    "shortTitle": "Metis: Workload-Aware Multi-Dimensional Histograms for Cardinality Estimation",
+    "authors": [
+      "Xuhua Huang",
+      "Xinyu Xiang",
+      "Zirui Hu",
+      "Zhicheng Pan",
+      "Siyang Weng",
+      "Rong Zhang",
+      "Chengcheng Yang",
+      "Xuan Zhou",
+      "Quanqing Xu",
+      "Chuanhui Yang"
+    ],
+    "year": 2026,
+    "venue": "PVLDB",
+    "status": "published",
+    "doi": "10.14778/3849423.3849428",
+    "url": "https://doi.org/10.14778/3849423.3849428",
+    "memberIds": [
+      "chengcheng-yang",
+      "zhicheng-pan"
+    ],
+    "sources": [
+      "https://lroethan.github.io/",
+      "https://api.crossref.org/works/10.14778/3849423.3849428"
+    ],
+    "checkedAt": "2026-12-03",
+    "topics": [
+      "Query optimization"
+    ],
+    "topicKeys": [
+      "optimizer"
+    ]
+  },
+  {
     "id": "obelisk",
     "label": "OBELISK",
     "title": "OBELISK: Efficient Offline Query Planning with Bayesian Optimization-Informed Language Model Reasoning",
